@@ -1,0 +1,93 @@
+
+body {
+    background-color: #e8dcc5;
+    background-image: url("imagenes/imagendefondo.png");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: #3b2618;
+    font-family: 'Lora', serif;
+    margin: 0;
+}
+
+header {
+    background-color: #3b2618;
+    color: #e8dcc5;
+    text-align: center;
+    padding: 35px;
+}
+
+header h1 {
+    font-family: 'Cinzel Decorative', serif;
+    font-size: 38px;
+}
+
+h2, h3 {
+    font-family: 'Cinzel Decorative', serif;
+    color: #65452d;
+    text-align: center;
+}
+
+nav {
+    background-color: #e8dcc5;
+    padding: 15px;
+    text-align: center;
+}
+
+nav li {
+    display: inline;
+    margin: 15px;
+}
+
+nav a {
+    color: #3b2618;
+}
+
+main {
+    text-align: center;
+    padding: 25px;
+}
+
+section {
+    background-color: #f5eddf;
+    margin: 25px auto;
+    padding: 25px;
+    max-width: 950px;
+}
+
+.card {
+    background-color: #fffaf0;
+    border: 2px solid #a58a65;
+    margin: 25px auto;
+    max-width: 650px;
+    padding: 20px;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+p {
+    line-height: 1.8;
+}
+
+.btn {
+    background-color: #e8dcc5;
+    color: #3b2618;
+    border: 2px solid #a58a65;
+    padding: 12px 25px;
+    text-decoration: none;
+}
+
+.btn:hover {
+    background-color: #d6c4a5;
+    color: #3b2618;
+}
+
+footer {
+    background-color: #3b2618;
+    color: #e8dcc5;
+    text-align: center;
+    padding: 20px;
+}
